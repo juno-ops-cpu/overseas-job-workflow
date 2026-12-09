@@ -1,0 +1,4 @@
+interface:
+  display_name: "海外求职工作流"
+  short_description: "从求职者资料和岗位核查，到投递决策、定向简历、填表与回执记录"
+  default_prompt: "用 $overseas-job-workflow 继续今天的海外探索，先核对求职资料和投递表，再找并复核值得跟进的岗位。"
